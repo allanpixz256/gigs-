@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #0b1f4b;
+  --color-navy-800: #102a63;
+  --color-navy-700: #173680;
+  --color-leaf: #14b866;
+  --color-leaf-dark: #0b8f4d;
+  --color-leaf-soft: #e6f8ee;
+  --color-mist: #f3f5f9;
+  --color-ink: #121a2b;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: var(--font-sans);
+  color: var(--color-ink);
+  background: #fff;
+  font-size: 17px;
+  line-height: 1.5;
+}
+:focus-visible {
+  outline: 3px solid var(--color-leaf);
+  outline-offset: 2px;
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-full px-6 py-2.5 text-base font-semibold transition active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-primary {
+    @apply bg-leaf text-white shadow-sm hover:bg-leaf-dark;
+  }
+  .btn-navy {
+    @apply bg-navy text-white hover:bg-navy-700;
+  }
+  .btn-outline {
+    @apply border-2 border-navy/15 bg-white text-navy hover:border-navy/40 hover:bg-mist;
+  }
+  .btn-danger {
+    @apply bg-red-600 text-white hover:bg-red-700;
+  }
+  .btn-sm {
+    @apply min-h-10 px-4 py-1.5 text-sm;
+  }
+  .card {
+    @apply rounded-3xl border border-slate-200 bg-white shadow-[0_1px_2px_rgba(16,24,40,0.04)];
+  }
+  .input {
+    @apply block min-h-12 w-full rounded-2xl border-2 border-slate-200 bg-white px-4 py-2.5 text-base text-ink placeholder:text-slate-400 focus:border-leaf focus:outline-none;
+  }
+  .label {
+    @apply mb-1.5 block text-sm font-semibold text-navy;
+  }
+  .badge {
+    @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-semibold;
+  }
+  .chip {
+    @apply inline-flex min-h-10 cursor-pointer items-center gap-1.5 rounded-full border-2 border-slate-200 bg-white px-4 py-1.5 text-sm font-medium text-navy transition hover:border-leaf;
+  }
+  .chip-on {
+    @apply border-leaf bg-leaf-soft text-leaf-dark;
+  }
+  .container-x {
+    @apply mx-auto w-full max-w-6xl px-4 sm:px-6;
+  }
+  .h1 {
+    @apply text-3xl font-extrabold leading-tight tracking-tight text-navy sm:text-4xl;
+  }
+  .h2 {
+    @apply text-2xl font-extrabold tracking-tight text-navy sm:text-3xl;
+  }
+}
+
+.scroll-snap-x {
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+}
+.scroll-snap-x > * {
+  scroll-snap-align: center;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  scrollbar-width: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
