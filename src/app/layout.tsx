@@ -13,6 +13,9 @@ export const metadata: Metadata = {
   title: "GIGS — Work. Earn. Connect.",
   description:
     "GIGS is Uganda's simple job marketplace. Find work, find workers, get things done — from one-day gigs to full-time jobs.",
+  verification: {
+    google: "hEO7bXl4aMfDqBhWhP2mEd8FwWthyEnj7FBlauBBmUE",
+  },
 };
 
 export const viewport: Viewport = {
