@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   description:
     "GIGS is Uganda's simple job marketplace. Find work, find workers, get things done — from one-day gigs to full-time jobs.",
   verification: {
-    google: "hEO7bXl4aMfDqBhWhP2mEd8FwWthyEnj7FBlauBBmUE",
+    google: "QibHg3v6w0c_kEx3iM3rmElxJphtA9jan9YqvxNP3kw",
   },
 };
 
